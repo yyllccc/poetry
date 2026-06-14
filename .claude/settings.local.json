@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import poetry; print\\(poetry.__version__\\)\")",
+      "Bash(poetry --version)"
+    ]
+  }
+}
